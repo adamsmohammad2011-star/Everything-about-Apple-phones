@@ -1,9 +1,100 @@
-h1{ color:brown}
-.h{color:crimson}
+@import url('https://googleapis.com');
+h1 {
+  background: linear-gradient(90deg, #F77E2D,#BFA48F , #5A1A28);
+  background-size: 300% 300%;
+  animation: moveGradient 5s linear infinite;
+
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-align:center;
+  font-family:"Tajawal", sans-serif;
+}
+
+body {
+  background-image: url('imges/download.jfif');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.h{
+  background: linear-gradient(90deg, RED, #5A1A28);
+  background-size: 300% 300%;
+  animation: moveGradient 5s linear infinite;
+
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-align:center;text-align:center
+}
+
+.t{
+  background: linear-gradient(90deg, #5A1A28ED, #F77E2D);
+  background-size: 300% 300%;
+  animation: moveGradient 5s linear infinite;
+
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-align:center;text-align:center
+  }
+
+.a18{color:#5A1A28}
+
+.a17{color:#F77E2D}
+
+.a16{color:#BFA48F}
+
+.a15{color:#837F7D}
+
+.b18{background-color:#5A1A28;
+  width:180px;
+  height: 100px;
+  text-align:center;
+  margin: 100px;
+  margin-bottom: 10px;
+  margin-top:20px
+}
+
+.b17{background-color:#F77E2D;
+  width:180px;
+  height: 100px;
+  text-align:center;
+  margin: 100px;
+  margin-bottom: 10px;
+  margin-top:20px
+}
+
+.b16{background-color:#BFA48F;
+  width:180px;
+  height: 100px;
+  text-align:center;
+  margin: 100px;
+  margin-bottom: 10px;
+  margin-top:20px
+}
+
+.b15{background-color:#837F7D;
+  width:180px;
+  height: 100px;
+  text-align:center;
+  margin: 100px;
+  margin-bottom: 10px;
+  margin-top:20px
+}
+
 footer {
   text-align: center;
   padding: 20px;
   background-color: #f1f1f1;
   color: #333;
   font-size: 14px;
+}
+
+@keyframes moveGradient {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
 }
