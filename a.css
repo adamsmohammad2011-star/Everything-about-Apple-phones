@@ -30,6 +30,17 @@ body {
   text-align:center;text-align:center
 }
 
+h2 {background: linear-gradient(90deg, #F77E2D,#BFA48F , #5A1A28,red);
+  background-size: 300% 300%;
+  animation: moveGradient 5s linear infinite;
+
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-align:center;
+  font-family:"Tajawal", sans-serif;
+}
+
 .t{
   background: linear-gradient(90deg, #5A1A28ED, #F77E2D);
   background-size: 300% 300%;
@@ -91,6 +102,13 @@ footer {
   background-color: #f1f1f1;
   color: #333;
   font-size: 14px;
+}
+
+.center-screen {
+  display: flex;
+  justify-content: center; /* التوسيط أفقياً */
+  align-items: center;     /* التوسيط عمودياً */
+  height: vh;           /* يجعل الحاوية تأخذ طول الشاشة بالكامل */
 }
 
 @keyframes moveGradient {
